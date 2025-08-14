@@ -1,0 +1,17 @@
+{
+  "name": "random-video-chat2025-fixed",
+  "version": "1.0.0",
+  "description": "Fully fixed Random Video Chat 2025, mobile & desktop responsive, Render-ready",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
